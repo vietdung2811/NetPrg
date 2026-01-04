@@ -25,7 +25,7 @@ c. Cập nhật giá trị orderCode trong đối tượng Order.
 d. Triệu gọi phương thức submitObject để gửi đối tượng Order đã được xử lý trở lại server.
 e. Kết thúc chương trình client.
 */
-
+/*
 import RMI.ObjectService;
 import RMI.Order;
 
@@ -90,3 +90,4 @@ public class r5L4Oiyt_RMI_Object {
         return part1 + part2 + part3;
     }
 }
+*/

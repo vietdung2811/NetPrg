@@ -7,8 +7,12 @@
  * cwPl40J7_WS_CharacterService
  * @author vietd
  */
+
+
 import java.util.ArrayList;
 import java.util.List;
+import vn.medianews.CharacterService;
+import vn.medianews.CharacterService_Service;
 
 public class cwPl40J7_WS_CharacterService {
 
@@ -77,4 +81,3 @@ public class cwPl40J7_WS_CharacterService {
                         .toArray(String[]::new));
     }
 }
-

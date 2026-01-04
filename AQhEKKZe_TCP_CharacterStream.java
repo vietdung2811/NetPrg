@@ -12,7 +12,7 @@ d.	Đóng kết nối và kết thúc chương trình
 /**
  * AQhEKKZe_TCP_CharacterStream
  * @author vietd
- */
+ */ 
 import java.io.*;
 import java.net.Socket;
 import java.util.LinkedHashSet;

@@ -7,6 +7,7 @@ b. Nhận thông điệp là một chuỗi từ server theo định dạng "requ
     n là số phần tử của mảng.
     k là kích thước cửa sổ trượt (k < n).
     z1 đến zn là n phần tử là số nguyên của mảng.
+http://203.162.10.109:8080/JNPWS/CharacterService?wsdl
 */
 import java.net.*;
 import java.util.*;
